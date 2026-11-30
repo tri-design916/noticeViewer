@@ -782,5 +782,19 @@
     },
     "newPosts": [],
     "notifyFailed": false
+  },
+  {
+    "at": "2026-11-30T06:00:53.156Z",
+    "sites": {
+      "ihnw": true,
+      "gcwc": true,
+      "gnlifeline": true,
+      "bohyun": true,
+      "gdolbom": true
+    },
+    "newPosts": [
+      "ihnw:194"
+    ],
+    "notifyFailed": false
   }
 ]
