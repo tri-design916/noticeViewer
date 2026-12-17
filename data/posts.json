@@ -3,35 +3,35 @@
     "ihnw": {
       "name": "정수사복지재단 노인통합지원센터",
       "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3",
-      "lastSuccess": "2026-12-17T00:00:54.547Z",
+      "lastSuccess": "2026-12-17T06:00:50.641Z",
       "lastError": null,
       "count": 15
     },
     "gcwc": {
       "name": "김해시종합사회복지관",
       "url": "https://gcwc.or.kr/post/recruit",
-      "lastSuccess": "2026-12-17T00:00:54.547Z",
+      "lastSuccess": "2026-12-17T06:00:50.641Z",
       "lastError": null,
       "count": 15
     },
     "gnlifeline": {
       "name": "생명의전화 노인통합지원센터",
       "url": "http://www.gnlifeline.or.kr/web/community/01.html",
-      "lastSuccess": "2026-12-17T00:00:54.547Z",
+      "lastSuccess": "2026-12-17T06:00:50.641Z",
       "lastError": null,
       "count": 20
     },
     "bohyun": {
       "name": "보현행원",
       "url": "https://bohyun.kr/bbs/board.php?bo_table=m50",
-      "lastSuccess": "2026-12-17T00:00:54.547Z",
+      "lastSuccess": "2026-12-17T06:00:50.641Z",
       "lastError": null,
       "count": 16
     },
     "gdolbom": {
       "name": "김해돌봄지원센터",
       "url": "http://www.gdolbom.or.kr/bbs/board.php?bo_table=table44",
-      "lastSuccess": "2026-12-17T00:00:54.547Z",
+      "lastSuccess": "2026-12-17T06:00:50.641Z",
       "lastError": null,
       "count": 15,
       "lastErrorAt": "2026-12-16T00:00:51.451Z"
@@ -429,6 +429,19 @@
       "excluded": true
     },
     {
+      "key": "bohyun:68",
+      "site": "bohyun",
+      "id": "68",
+      "title": "이사회 회의록공고(25.10.13) 제1차 추경예산안 의결",
+      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=68",
+      "date": "2026-10-21",
+      "keyword": null,
+      "firstSeen": "2026-10-29T12:49:23.646Z",
+      "baseline": true,
+      "notified": true,
+      "excluded": false
+    },
+    {
       "key": "gcwc:2642",
       "site": "gcwc",
       "id": "2642",
@@ -780,6 +793,32 @@
       "excluded": false
     },
     {
+      "key": "bohyun:67",
+      "site": "bohyun",
+      "id": "67",
+      "title": "보현행원노인요양원 주간근무 전담 요양보호사 모집",
+      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=67",
+      "date": "2026-06-13",
+      "keyword": null,
+      "firstSeen": "2026-10-29T12:49:23.646Z",
+      "baseline": true,
+      "notified": true,
+      "excluded": false
+    },
+    {
+      "key": "bohyun:66",
+      "site": "bohyun",
+      "id": "66",
+      "title": "이사회 회의록 공고(25.05.26) 이사 및 감사임면의 건",
+      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=66",
+      "date": "2026-06-11",
+      "keyword": null,
+      "firstSeen": "2026-10-29T12:49:23.646Z",
+      "baseline": true,
+      "notified": true,
+      "excluded": false
+    },
+    {
       "key": "gnlifeline:7921",
       "site": "gnlifeline",
       "id": "7921",
@@ -864,6 +903,19 @@
       "title": "2026년 노인맞춤돌봄서비스 전담사회복지사 채용 공고",
       "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=184",
       "date": "2026-05-12",
+      "keyword": null,
+      "firstSeen": "2026-10-29T12:49:23.646Z",
+      "baseline": true,
+      "notified": true,
+      "excluded": false
+    },
+    {
+      "key": "bohyun:65",
+      "site": "bohyun",
+      "id": "65",
+      "title": "24년 결산안 공고",
+      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=65",
+      "date": "2026-05-02",
       "keyword": null,
       "firstSeen": "2026-10-29T12:49:23.646Z",
       "baseline": true,
@@ -988,6 +1040,19 @@
       "excluded": false
     },
     {
+      "key": "bohyun:61",
+      "site": "bohyun",
+      "id": "61",
+      "title": "이사회회의록 공고(25.03.17) 24년 결산안 의결",
+      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=61",
+      "date": "2026-03-25",
+      "keyword": null,
+      "firstSeen": "2026-10-29T12:49:23.646Z",
+      "baseline": true,
+      "notified": true,
+      "excluded": false
+    },
+    {
       "key": "gdolbom:50",
       "site": "gdolbom",
       "id": "50",
@@ -1053,6 +1118,19 @@
       "excluded": false
     },
     {
+      "key": "bohyun:58",
+      "site": "bohyun",
+      "id": "58",
+      "title": "이사회회의록 공고)(25.02.14) 정관변경의 건",
+      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=58",
+      "date": "2026-02-27",
+      "keyword": null,
+      "excluded": false,
+      "firstSeen": "2026-12-17T06:00:50.641Z",
+      "baseline": false,
+      "notified": false
+    },
+    {
       "key": "ihnw:173",
       "site": "ihnw",
       "id": "173",
@@ -1090,6 +1168,19 @@
       "baseline": true,
       "notified": true,
       "excluded": false
+    },
+    {
+      "key": "bohyun:54",
+      "site": "bohyun",
+      "id": "54",
+      "title": "이사회회의록 공고(24.12.18) 24년 추경예산안 및 25년 예산안 의결",
+      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=54",
+      "date": "2025-12-25",
+      "keyword": null,
+      "excluded": false,
+      "firstSeen": "2026-12-17T06:00:50.641Z",
+      "baseline": false,
+      "notified": false
     },
     {
       "key": "bohyun:71",
@@ -1196,6 +1287,19 @@
       "excluded": false
     },
     {
+      "key": "bohyun:50",
+      "site": "bohyun",
+      "id": "50",
+      "title": "이사회 회의록공고(24.11.19) 이사임면, 제1차 추경예산안 의결",
+      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=50",
+      "date": "2025-11-27",
+      "keyword": null,
+      "excluded": false,
+      "firstSeen": "2026-12-17T06:00:50.641Z",
+      "baseline": false,
+      "notified": false
+    },
+    {
       "key": "bohyun:69",
       "site": "bohyun",
       "id": "69",
@@ -1235,56 +1339,17 @@
       "excluded": false
     },
     {
-      "key": "bohyun:68",
+      "key": "bohyun:49",
       "site": "bohyun",
-      "id": "68",
-      "title": "이사회 회의록공고(25.10.13) 제1차 추경예산안 의결",
-      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=68",
-      "date": "2025-10-21",
+      "id": "49",
+      "title": "이사회회의록공고(24.05.25) 임원임면안 의결",
+      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=49",
+      "date": "2025-06-05",
       "keyword": null,
-      "firstSeen": "2026-10-29T12:49:23.646Z",
-      "baseline": true,
-      "notified": true,
-      "excluded": false
-    },
-    {
-      "key": "bohyun:67",
-      "site": "bohyun",
-      "id": "67",
-      "title": "보현행원노인요양원 주간근무 전담 요양보호사 모집",
-      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=67",
-      "date": "2025-06-13",
-      "keyword": null,
-      "firstSeen": "2026-10-29T12:49:23.646Z",
-      "baseline": true,
-      "notified": true,
-      "excluded": false
-    },
-    {
-      "key": "bohyun:66",
-      "site": "bohyun",
-      "id": "66",
-      "title": "이사회 회의록 공고(25.05.26) 이사 및 감사임면의 건",
-      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=66",
-      "date": "2025-06-11",
-      "keyword": null,
-      "firstSeen": "2026-10-29T12:49:23.646Z",
-      "baseline": true,
-      "notified": true,
-      "excluded": false
-    },
-    {
-      "key": "bohyun:65",
-      "site": "bohyun",
-      "id": "65",
-      "title": "24년 결산안 공고",
-      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=65",
-      "date": "2025-05-02",
-      "keyword": null,
-      "firstSeen": "2026-10-29T12:49:23.646Z",
-      "baseline": true,
-      "notified": true,
-      "excluded": false
+      "excluded": false,
+      "firstSeen": "2026-12-17T06:00:50.641Z",
+      "baseline": false,
+      "notified": false
     },
     {
       "key": "bohyun:64",
@@ -1311,6 +1376,19 @@
       "baseline": true,
       "notified": true,
       "excluded": false
+    },
+    {
+      "key": "bohyun:48",
+      "site": "bohyun",
+      "id": "48",
+      "title": "24년 결산안 공고",
+      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=48",
+      "date": "2025-04-11",
+      "keyword": null,
+      "excluded": false,
+      "firstSeen": "2026-12-17T06:00:50.641Z",
+      "baseline": false,
+      "notified": false
     },
     {
       "key": "bohyun:63",
@@ -1352,17 +1430,17 @@
       "excluded": false
     },
     {
-      "key": "bohyun:61",
+      "key": "bohyun:47",
       "site": "bohyun",
-      "id": "61",
-      "title": "이사회회의록 공고(25.03.17) 24년 결산안 의결",
-      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=61",
+      "id": "47",
+      "title": "이사회 회의록(24.03.16)",
+      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=47",
       "date": "2025-03-25",
       "keyword": null,
-      "firstSeen": "2026-10-29T12:49:23.646Z",
-      "baseline": true,
-      "notified": true,
-      "excluded": false
+      "excluded": false,
+      "firstSeen": "2026-12-17T06:00:50.641Z",
+      "baseline": false,
+      "notified": false
     },
     {
       "key": "bohyun:59",
@@ -1404,6 +1482,19 @@
       "excluded": false
     },
     {
+      "key": "bohyun:46",
+      "site": "bohyun",
+      "id": "46",
+      "title": "이사회 회의록(23.12.16)",
+      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=46",
+      "date": "2024-12-22",
+      "keyword": null,
+      "excluded": false,
+      "firstSeen": "2026-12-17T06:00:50.641Z",
+      "baseline": false,
+      "notified": false
+    },
+    {
       "key": "gdolbom:39",
       "site": "gdolbom",
       "id": "39",
@@ -1428,9 +1519,61 @@
       "baseline": true,
       "notified": true,
       "excluded": true
+    },
+    {
+      "key": "bohyun:40",
+      "site": "bohyun",
+      "id": "40",
+      "title": "이사회회의록 공고(23.05.20) 감사임면 의결",
+      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=40",
+      "date": "2024-06-01",
+      "keyword": null,
+      "excluded": false,
+      "firstSeen": "2026-12-17T06:00:50.641Z",
+      "baseline": false,
+      "notified": false
+    },
+    {
+      "key": "bohyun:39",
+      "site": "bohyun",
+      "id": "39",
+      "title": "2022년 사회복지법인 보현행원(종합) 결산안 공고",
+      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=39",
+      "date": "2024-04-20",
+      "keyword": null,
+      "excluded": false,
+      "firstSeen": "2026-12-17T06:00:50.641Z",
+      "baseline": false,
+      "notified": false
+    },
+    {
+      "key": "bohyun:38",
+      "site": "bohyun",
+      "id": "38",
+      "title": "이사회회의록공고(23.03.18) 22년 결산안 의결",
+      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=38",
+      "date": "2024-03-22",
+      "keyword": null,
+      "excluded": false,
+      "firstSeen": "2026-12-17T06:00:50.641Z",
+      "baseline": false,
+      "notified": false
+    },
+    {
+      "key": "bohyun:37",
+      "site": "bohyun",
+      "id": "37",
+      "title": "이사회회의록공고(22.12.16) 22년 추경예산안, 23년 예산안 의결",
+      "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=37",
+      "date": "2023-12-23",
+      "keyword": null,
+      "excluded": false,
+      "firstSeen": "2026-12-17T06:00:50.641Z",
+      "baseline": false,
+      "notified": false
     }
   ],
-  "updatedAt": "2026-12-17T00:00:54.547Z",
+  "updatedAt": "2026-12-17T06:00:50.641Z",
   "keywords": [
     "생활지원사"
   ]
