@@ -3,35 +3,35 @@
     "ihnw": {
       "name": "정수사복지재단 노인통합지원센터",
       "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3",
-      "lastSuccess": "2026-12-17T06:00:50.641Z",
+      "lastSuccess": "2026-12-18T00:00:58.022Z",
       "lastError": null,
       "count": 15
     },
     "gcwc": {
       "name": "김해시종합사회복지관",
       "url": "https://gcwc.or.kr/post/recruit",
-      "lastSuccess": "2026-12-17T06:00:50.641Z",
+      "lastSuccess": "2026-12-18T00:00:58.022Z",
       "lastError": null,
       "count": 15
     },
     "gnlifeline": {
       "name": "생명의전화 노인통합지원센터",
       "url": "http://www.gnlifeline.or.kr/web/community/01.html",
-      "lastSuccess": "2026-12-17T06:00:50.641Z",
+      "lastSuccess": "2026-12-18T00:00:58.022Z",
       "lastError": null,
       "count": 20
     },
     "bohyun": {
       "name": "보현행원",
       "url": "https://bohyun.kr/bbs/board.php?bo_table=m50",
-      "lastSuccess": "2026-12-17T06:00:50.641Z",
+      "lastSuccess": "2026-12-18T00:00:58.022Z",
       "lastError": null,
       "count": 16
     },
     "gdolbom": {
       "name": "김해돌봄지원센터",
       "url": "http://www.gdolbom.or.kr/bbs/board.php?bo_table=table44",
-      "lastSuccess": "2026-12-17T06:00:50.641Z",
+      "lastSuccess": "2026-12-18T00:00:58.022Z",
       "lastError": null,
       "count": 15,
       "lastErrorAt": "2026-12-16T00:00:51.451Z"
@@ -143,32 +143,6 @@
       "notified": false
     },
     {
-      "key": "ihnw:196",
-      "site": "ihnw",
-      "id": "196",
-      "title": "노인일자리 및 사회활동지원사업 안전전담인력 채용공고",
-      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=196",
-      "date": "2026-12-02",
-      "keyword": null,
-      "excluded": false,
-      "firstSeen": "2026-12-03T00:01:00.116Z",
-      "baseline": false,
-      "notified": false
-    },
-    {
-      "key": "ihnw:195",
-      "site": "ihnw",
-      "id": "195",
-      "title": "의료•요양 돌봄 통합 지원 사업 사회복지사 채용공고",
-      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=195",
-      "date": "2026-12-02",
-      "keyword": null,
-      "excluded": false,
-      "firstSeen": "2026-12-03T00:01:00.116Z",
-      "baseline": false,
-      "notified": false
-    },
-    {
       "key": "gdolbom:56",
       "site": "gdolbom",
       "id": "56",
@@ -195,6 +169,19 @@
       "notified": "2026-12-02T00:00:46.533Z"
     },
     {
+      "key": "ihnw:197",
+      "site": "ihnw",
+      "id": "197",
+      "title": "2027년 노인맞춤돌봄서비스 사회복지사 모집공고",
+      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=197",
+      "date": "2026-11-30",
+      "keyword": null,
+      "excluded": false,
+      "firstSeen": "2026-12-18T00:00:58.022Z",
+      "baseline": false,
+      "notified": false
+    },
+    {
       "key": "gnlifeline:7937",
       "site": "gnlifeline",
       "id": "7937",
@@ -219,19 +206,6 @@
       "firstSeen": "2026-12-01T00:00:48.963Z",
       "baseline": false,
       "notified": false
-    },
-    {
-      "key": "ihnw:194",
-      "site": "ihnw",
-      "id": "194",
-      "title": "2027년 노인맞춤돌봄서비스 생활지원사 모집공고",
-      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=194",
-      "date": "2026-11-30",
-      "keyword": "생활지원사",
-      "excluded": false,
-      "firstSeen": "2026-11-30T06:00:53.156Z",
-      "baseline": false,
-      "notified": "2026-11-30T06:00:53.156Z"
     },
     {
       "key": "ihnw:193",
@@ -715,19 +689,6 @@
       "excluded": false
     },
     {
-      "key": "ihnw:192",
-      "site": "ihnw",
-      "id": "192",
-      "title": "2026년 노인맞춤돌봄서비스 생활지원사 채용공고",
-      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=192",
-      "date": "2026-07-28",
-      "keyword": "생활지원사",
-      "firstSeen": "2026-10-29T12:49:23.646Z",
-      "baseline": true,
-      "notified": true,
-      "excluded": false
-    },
-    {
       "key": "gdolbom:51",
       "site": "gdolbom",
       "id": "51",
@@ -778,19 +739,6 @@
       "baseline": true,
       "notified": true,
       "excluded": true
-    },
-    {
-      "key": "ihnw:190",
-      "site": "ihnw",
-      "id": "190",
-      "title": "2026년 노인맞춤돌봄서비스 전담사회복지사 채용 공고",
-      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=190",
-      "date": "2026-06-15",
-      "keyword": null,
-      "firstSeen": "2026-10-29T12:49:23.646Z",
-      "baseline": true,
-      "notified": true,
-      "excluded": false
     },
     {
       "key": "bohyun:67",
@@ -897,19 +845,6 @@
       "excluded": true
     },
     {
-      "key": "ihnw:184",
-      "site": "ihnw",
-      "id": "184",
-      "title": "2026년 노인맞춤돌봄서비스 전담사회복지사 채용 공고",
-      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=184",
-      "date": "2026-05-12",
-      "keyword": null,
-      "firstSeen": "2026-10-29T12:49:23.646Z",
-      "baseline": true,
-      "notified": true,
-      "excluded": false
-    },
-    {
       "key": "bohyun:65",
       "site": "bohyun",
       "id": "65",
@@ -988,45 +923,6 @@
       "excluded": false
     },
     {
-      "key": "ihnw:179",
-      "site": "ihnw",
-      "id": "179",
-      "title": "2026년 노인맞춤돌봄서비스 전담사회복지사 채용 공고",
-      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=179",
-      "date": "2026-04-07",
-      "keyword": null,
-      "firstSeen": "2026-10-29T12:49:23.646Z",
-      "baseline": true,
-      "notified": true,
-      "excluded": false
-    },
-    {
-      "key": "ihnw:178",
-      "site": "ihnw",
-      "id": "178",
-      "title": "2025년 효능원노인통합지원센터 후원금품 수입 및 사용내역 공고",
-      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=178",
-      "date": "2026-04-07",
-      "keyword": null,
-      "firstSeen": "2026-10-29T12:49:23.646Z",
-      "baseline": true,
-      "notified": true,
-      "excluded": false
-    },
-    {
-      "key": "ihnw:177",
-      "site": "ihnw",
-      "id": "177",
-      "title": "2025년 효능원노인통합지원센터 결산 공고",
-      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=177",
-      "date": "2026-04-07",
-      "keyword": null,
-      "firstSeen": "2026-10-29T12:49:23.646Z",
-      "baseline": true,
-      "notified": true,
-      "excluded": false
-    },
-    {
       "key": "gnlifeline:7907",
       "site": "gnlifeline",
       "id": "7907",
@@ -1079,45 +975,6 @@
       "excluded": false
     },
     {
-      "key": "ihnw:176",
-      "site": "ihnw",
-      "id": "176",
-      "title": "방문요양 사회복지사 채용 공고(긴급)",
-      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=176",
-      "date": "2026-03-10",
-      "keyword": null,
-      "firstSeen": "2026-10-29T12:49:23.646Z",
-      "baseline": true,
-      "notified": true,
-      "excluded": false
-    },
-    {
-      "key": "ihnw:175",
-      "site": "ihnw",
-      "id": "175",
-      "title": "노인일자리 및 사회활동지원사업 담당자 채용 공고",
-      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=175",
-      "date": "2026-03-04",
-      "keyword": null,
-      "firstSeen": "2026-10-29T12:49:23.646Z",
-      "baseline": true,
-      "notified": true,
-      "excluded": false
-    },
-    {
-      "key": "ihnw:174",
-      "site": "ihnw",
-      "id": "174",
-      "title": "주간보호센터 사회복지사 채용 공고",
-      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=174",
-      "date": "2026-03-04",
-      "keyword": null,
-      "firstSeen": "2026-10-29T12:49:23.646Z",
-      "baseline": true,
-      "notified": true,
-      "excluded": false
-    },
-    {
       "key": "bohyun:58",
       "site": "bohyun",
       "id": "58",
@@ -1129,19 +986,6 @@
       "firstSeen": "2026-12-17T06:00:50.641Z",
       "baseline": false,
       "notified": false
-    },
-    {
-      "key": "ihnw:173",
-      "site": "ihnw",
-      "id": "173",
-      "title": "2026년 노인일자리 전담인력 채용 공고",
-      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=173",
-      "date": "2026-01-14",
-      "keyword": null,
-      "firstSeen": "2026-10-29T12:49:23.646Z",
-      "baseline": true,
-      "notified": true,
-      "excluded": false
     },
     {
       "key": "gdolbom:48",
@@ -1196,19 +1040,6 @@
       "excluded": true
     },
     {
-      "key": "ihnw:171",
-      "site": "ihnw",
-      "id": "171",
-      "title": "2025년 12월 효능원노인통합지원센터 요양보호사(주간보호) 구인 안내",
-      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=171",
-      "date": "2025-12-12",
-      "keyword": null,
-      "firstSeen": "2026-10-29T12:49:23.646Z",
-      "baseline": true,
-      "notified": true,
-      "excluded": false
-    },
-    {
       "key": "bohyun:70",
       "site": "bohyun",
       "id": "70",
@@ -1261,6 +1092,32 @@
       "excluded": false
     },
     {
+      "key": "ihnw:196",
+      "site": "ihnw",
+      "id": "196",
+      "title": "노인일자리 및 사회활동지원사업 안전전담인력 채용공고",
+      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=196",
+      "date": "2025-12-02",
+      "keyword": null,
+      "excluded": false,
+      "firstSeen": "2026-12-03T00:01:00.116Z",
+      "baseline": false,
+      "notified": false
+    },
+    {
+      "key": "ihnw:195",
+      "site": "ihnw",
+      "id": "195",
+      "title": "의료•요양 돌봄 통합 지원 사업 사회복지사 채용공고",
+      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=195",
+      "date": "2025-12-02",
+      "keyword": null,
+      "excluded": false,
+      "firstSeen": "2026-12-03T00:01:00.116Z",
+      "baseline": false,
+      "notified": false
+    },
+    {
       "key": "ihnw:167",
       "site": "ihnw",
       "id": "167",
@@ -1285,6 +1142,19 @@
       "baseline": true,
       "notified": true,
       "excluded": false
+    },
+    {
+      "key": "ihnw:194",
+      "site": "ihnw",
+      "id": "194",
+      "title": "2027년 노인맞춤돌봄서비스 생활지원사 모집공고",
+      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=194",
+      "date": "2025-11-30",
+      "keyword": "생활지원사",
+      "excluded": false,
+      "firstSeen": "2026-11-30T06:00:53.156Z",
+      "baseline": false,
+      "notified": "2026-11-30T06:00:53.156Z"
     },
     {
       "key": "bohyun:50",
@@ -1339,6 +1209,32 @@
       "excluded": false
     },
     {
+      "key": "ihnw:192",
+      "site": "ihnw",
+      "id": "192",
+      "title": "2026년 노인맞춤돌봄서비스 생활지원사 채용공고",
+      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=192",
+      "date": "2025-07-28",
+      "keyword": "생활지원사",
+      "firstSeen": "2026-10-29T12:49:23.646Z",
+      "baseline": true,
+      "notified": true,
+      "excluded": false
+    },
+    {
+      "key": "ihnw:190",
+      "site": "ihnw",
+      "id": "190",
+      "title": "2026년 노인맞춤돌봄서비스 전담사회복지사 채용 공고",
+      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=190",
+      "date": "2025-06-15",
+      "keyword": null,
+      "firstSeen": "2026-10-29T12:49:23.646Z",
+      "baseline": true,
+      "notified": true,
+      "excluded": false
+    },
+    {
       "key": "bohyun:49",
       "site": "bohyun",
       "id": "49",
@@ -1350,6 +1246,19 @@
       "firstSeen": "2026-12-17T06:00:50.641Z",
       "baseline": false,
       "notified": false
+    },
+    {
+      "key": "ihnw:184",
+      "site": "ihnw",
+      "id": "184",
+      "title": "2026년 노인맞춤돌봄서비스 전담사회복지사 채용 공고",
+      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=184",
+      "date": "2025-05-12",
+      "keyword": null,
+      "firstSeen": "2026-10-29T12:49:23.646Z",
+      "baseline": true,
+      "notified": true,
+      "excluded": false
     },
     {
       "key": "bohyun:64",
@@ -1398,6 +1307,45 @@
       "url": "https://bohyun.kr/bbs/board.php?bo_table=m50&wr_id=63",
       "date": "2025-04-08",
       "keyword": "생활지원사",
+      "firstSeen": "2026-10-29T12:49:23.646Z",
+      "baseline": true,
+      "notified": true,
+      "excluded": false
+    },
+    {
+      "key": "ihnw:179",
+      "site": "ihnw",
+      "id": "179",
+      "title": "2026년 노인맞춤돌봄서비스 전담사회복지사 채용 공고",
+      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=179",
+      "date": "2025-04-07",
+      "keyword": null,
+      "firstSeen": "2026-10-29T12:49:23.646Z",
+      "baseline": true,
+      "notified": true,
+      "excluded": false
+    },
+    {
+      "key": "ihnw:178",
+      "site": "ihnw",
+      "id": "178",
+      "title": "2025년 효능원노인통합지원센터 후원금품 수입 및 사용내역 공고",
+      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=178",
+      "date": "2025-04-07",
+      "keyword": null,
+      "firstSeen": "2026-10-29T12:49:23.646Z",
+      "baseline": true,
+      "notified": true,
+      "excluded": false
+    },
+    {
+      "key": "ihnw:177",
+      "site": "ihnw",
+      "id": "177",
+      "title": "2025년 효능원노인통합지원센터 결산 공고",
+      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=177",
+      "date": "2025-04-07",
+      "keyword": null,
       "firstSeen": "2026-10-29T12:49:23.646Z",
       "baseline": true,
       "notified": true,
@@ -1456,6 +1404,58 @@
       "excluded": false
     },
     {
+      "key": "ihnw:176",
+      "site": "ihnw",
+      "id": "176",
+      "title": "방문요양 사회복지사 채용 공고(긴급)",
+      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=176",
+      "date": "2025-03-10",
+      "keyword": null,
+      "firstSeen": "2026-10-29T12:49:23.646Z",
+      "baseline": true,
+      "notified": true,
+      "excluded": false
+    },
+    {
+      "key": "ihnw:175",
+      "site": "ihnw",
+      "id": "175",
+      "title": "노인일자리 및 사회활동지원사업 담당자 채용 공고",
+      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=175",
+      "date": "2025-03-04",
+      "keyword": null,
+      "firstSeen": "2026-10-29T12:49:23.646Z",
+      "baseline": true,
+      "notified": true,
+      "excluded": false
+    },
+    {
+      "key": "ihnw:174",
+      "site": "ihnw",
+      "id": "174",
+      "title": "주간보호센터 사회복지사 채용 공고",
+      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=174",
+      "date": "2025-03-04",
+      "keyword": null,
+      "firstSeen": "2026-10-29T12:49:23.646Z",
+      "baseline": true,
+      "notified": true,
+      "excluded": false
+    },
+    {
+      "key": "ihnw:173",
+      "site": "ihnw",
+      "id": "173",
+      "title": "2026년 노인일자리 전담인력 채용 공고",
+      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=173",
+      "date": "2025-01-14",
+      "keyword": null,
+      "firstSeen": "2026-10-29T12:49:23.646Z",
+      "baseline": true,
+      "notified": true,
+      "excluded": false
+    },
+    {
       "key": "gdolbom:41",
       "site": "gdolbom",
       "id": "41",
@@ -1493,6 +1493,19 @@
       "firstSeen": "2026-12-17T06:00:50.641Z",
       "baseline": false,
       "notified": false
+    },
+    {
+      "key": "ihnw:171",
+      "site": "ihnw",
+      "id": "171",
+      "title": "2025년 12월 효능원노인통합지원센터 요양보호사(주간보호) 구인 안내",
+      "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3&wr_id=171",
+      "date": "2024-12-12",
+      "keyword": null,
+      "firstSeen": "2026-10-29T12:49:23.646Z",
+      "baseline": true,
+      "notified": true,
+      "excluded": false
     },
     {
       "key": "gdolbom:39",
@@ -1573,7 +1586,7 @@
       "notified": false
     }
   ],
-  "updatedAt": "2026-12-17T06:00:50.641Z",
+  "updatedAt": "2026-12-18T00:00:58.022Z",
   "keywords": [
     "생활지원사"
   ]
