@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-11-09T00:00:50.426Z",
-    "sites": {
-      "ihnw": true,
-      "gcwc": true,
-      "gnlifeline": true,
-      "bohyun": true,
-      "gdolbom": true
-    },
-    "newPosts": [],
-    "notifyFailed": false
-  },
-  {
     "at": "2026-11-09T06:00:48.825Z",
     "sites": {
       "ihnw": true,
@@ -1197,6 +1185,18 @@
   },
   {
     "at": "2026-12-28T06:01:00.321Z",
+    "sites": {
+      "ihnw": true,
+      "gcwc": true,
+      "gnlifeline": true,
+      "bohyun": false,
+      "gdolbom": true
+    },
+    "newPosts": [],
+    "notifyFailed": false
+  },
+  {
+    "at": "2026-12-29T00:00:59.193Z",
     "sites": {
       "ihnw": true,
       "gcwc": true,
