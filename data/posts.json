@@ -3,21 +3,21 @@
     "ihnw": {
       "name": "정수사복지재단 노인통합지원센터",
       "url": "http://www.ihnw.or.kr/jm_bbs/bbs/board.php?bo_table=jm_notice3",
-      "lastSuccess": "2026-12-31T06:00:54.236Z",
+      "lastSuccess": "2027-01-01T00:01:06.302Z",
       "lastError": null,
       "count": 15
     },
     "gcwc": {
       "name": "김해시종합사회복지관",
       "url": "https://gcwc.or.kr/post/recruit",
-      "lastSuccess": "2026-12-31T06:00:54.236Z",
+      "lastSuccess": "2027-01-01T00:01:06.302Z",
       "lastError": null,
       "count": 15
     },
     "gnlifeline": {
       "name": "생명의전화 노인통합지원센터",
       "url": "http://www.gnlifeline.or.kr/web/community/01.html",
-      "lastSuccess": "2026-12-31T06:00:54.236Z",
+      "lastSuccess": "2027-01-01T00:01:06.302Z",
       "lastError": null,
       "count": 20
     },
@@ -27,7 +27,7 @@
       "lastSuccess": "2026-12-27T06:00:56.802Z",
       "lastError": "게시글을 하나도 찾지 못했습니다 (페이지 구조 변경 가능성)",
       "count": 16,
-      "lastErrorAt": "2026-12-31T06:00:54.236Z"
+      "lastErrorAt": "2027-01-01T00:01:06.302Z"
     },
     "gdolbom": {
       "name": "김해돌봄지원센터",
@@ -35,10 +35,23 @@
       "lastSuccess": "2026-12-29T06:50:19.310Z",
       "lastError": "게시글을 하나도 찾지 못했습니다 (페이지 구조 변경 가능성)",
       "count": 15,
-      "lastErrorAt": "2026-12-31T06:00:54.236Z"
+      "lastErrorAt": "2027-01-01T00:01:06.302Z"
     }
   },
   "posts": [
+    {
+      "key": "gnlifeline:7944",
+      "site": "gnlifeline",
+      "id": "7944",
+      "title": "사회복지법인 경남생명의전화 및 부설 생명의전화 노인통합지원센터 2027년 세입,세출 예산 공지",
+      "url": "http://www.gnlifeline.or.kr/web/community/01.html?ptype=view&idx=7944&page=1&code=notice",
+      "date": "2026-12-31",
+      "keyword": null,
+      "excluded": false,
+      "firstSeen": "2027-01-01T00:01:06.302Z",
+      "baseline": false,
+      "notified": false
+    },
     {
       "key": "ihnw:199",
       "site": "ihnw",
@@ -1613,7 +1626,7 @@
       "notified": false
     }
   ],
-  "updatedAt": "2026-12-31T06:00:54.236Z",
+  "updatedAt": "2027-01-01T00:01:06.302Z",
   "keywords": [
     "생활지원사"
   ]
